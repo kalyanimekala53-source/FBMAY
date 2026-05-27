@@ -4,7 +4,7 @@
   <test thread-count="5" name="Test">
     <classes>
       <class name="Runner3.Runnerclass3"></class>
-      <class name="Runner3.rerurnfailedtestcase"></class>
+   
     </classes>
     
   </test> <!-- Test -->
